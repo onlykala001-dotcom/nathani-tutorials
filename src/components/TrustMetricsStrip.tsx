@@ -30,17 +30,17 @@ const metrics = [
 
 export function TrustMetricsStrip() {
   return (
-    <section aria-label="Key achievements" className="border-y border-slate-200 bg-[#1E2B58] py-8 sm:py-10">
+    <section aria-label="Key achievements" className="bg-[#1E2B58] py-7 sm:py-9">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+        <div className="grid grid-cols-1 divide-y divide-white/15 sm:grid-cols-2 sm:divide-y-0 sm:gap-6 lg:grid-cols-4 lg:gap-0 lg:divide-x">
           {metrics.map((item) => {
             const Icon = item.icon;
             return (
               <div
                 key={item.value}
-                className="flex items-center gap-3.5 rounded-2xl bg-white/8 p-4 ring-1 ring-white/12 backdrop-blur-xs"
+                className="flex items-center gap-3.5 py-3.5 first:pt-0 last:pb-0 sm:py-0 lg:px-6 lg:first:pl-0 lg:last:pr-0"
               >
-                <div className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${item.accent}`}>
+                <div className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${item.accent}`}>
                   <Icon className="h-5 w-5" />
                 </div>
                 <div className="min-w-0">

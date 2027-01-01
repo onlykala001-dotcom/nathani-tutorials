@@ -20,7 +20,7 @@ export function FaqSection() {
           </p>
         </div>
 
-        <div className="mt-10 divide-y divide-slate-200 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xs">
+        <div className="mt-9 divide-y divide-slate-200 overflow-hidden rounded-2xl border border-slate-200 bg-white">
           {faqItems.map((item) => {
             const isOpen = openId === item.id;
             const panelId = `faq-panel-${item.id}`;

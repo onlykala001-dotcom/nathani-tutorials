@@ -65,8 +65,8 @@ export function VoicesSection() {
 
           {/* Right Verified Quote + Recurring Review Themes */}
           <div className="lg:col-span-7 space-y-4">
-            <blockquote className="relative rounded-3xl border border-[#1E2B58]/15 bg-gradient-to-br from-[#EEF2FA]/80 via-white to-white p-6 shadow-xs sm:p-8">
-              <MessageSquareQuote className="h-8 w-8 text-[#9B1C2E]/25" aria-hidden="true" />
+            <blockquote className="relative rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6 sm:p-7">
+              <MessageSquareQuote className="h-7 w-7 text-[#9B1C2E]/40" aria-hidden="true" />
               <p className="mt-3 font-display text-lg font-bold leading-snug text-[#1E2B58] sm:text-xl">
                 “Five stars for the amazing faculty! The teachers here don&apos;t just teach, they make sure you understand the concepts...”
               </p>

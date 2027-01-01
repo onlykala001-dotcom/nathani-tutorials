@@ -15,21 +15,8 @@ export function HeroSection({ onBookDemo }: HeroSectionProps) {
   return (
     <section
       id="top"
-      className="relative overflow-hidden bg-gradient-to-b from-[#F8FAFC] via-white to-white pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-16 lg:pb-20"
+      className="relative overflow-hidden bg-gradient-to-b from-[#F8FAFC] to-white pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-14 lg:pb-18"
     >
-      {/* Subtle academic grid backdrop */}
-      <div
-        className="pointer-events-none absolute inset-0 opacity-[0.35]"
-        aria-hidden="true"
-        style={{
-          backgroundImage:
-            'radial-gradient(#cbd5e1 1px, transparent 1px)',
-          backgroundSize: '28px 28px',
-          maskImage: 'linear-gradient(to bottom, black 20%, transparent 90%)',
-          WebkitMaskImage: 'linear-gradient(to bottom, black 20%, transparent 90%)',
-        }}
-      />
-
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Copy */}
@@ -134,62 +121,40 @@ export function HeroSection({ onBookDemo }: HeroSectionProps) {
                 </div>
               </div>
 
-              {/* Floating Stat Cards — responsive grid on mobile, crisp floating badges on sm+ */}
-              <div className="mt-4 grid grid-cols-3 gap-2 sm:hidden">
-                <div className="rounded-xl border border-slate-200 bg-white p-2.5 text-center shadow-xs">
-                  <p className="font-display text-sm font-extrabold text-[#1E2B58] tabular-nums">100%</p>
-                  <p className="mt-0.5 text-[10px] font-medium leading-tight text-slate-600">Annual Result</p>
+              {/* Clean 3-Stat Bar (no overlapping cards, crisp readability on every screen) */}
+              <div className="mt-3 grid grid-cols-3 divide-x divide-slate-200 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs">
+                <div className="flex flex-col items-center justify-center px-2 py-3 text-center sm:flex-row sm:gap-2.5 sm:px-3">
+                  <Award className="hidden h-5 w-5 shrink-0 text-[#1E2B58] sm:block" />
+                  <div>
+                    <p className="font-display text-sm font-extrabold leading-none text-[#1E2B58] tabular-nums sm:text-base">
+                      100%
+                    </p>
+                    <p className="mt-1 text-[11px] font-medium leading-tight text-slate-600">
+                      Annual Result
+                    </p>
+                  </div>
                 </div>
-                <div className="rounded-xl border border-amber-300/70 bg-amber-50 p-2.5 text-center shadow-xs">
-                  <p className="font-display text-sm font-extrabold text-[#854D0E] tabular-nums">100/100</p>
-                  <p className="mt-0.5 text-[10px] font-medium leading-tight text-slate-700">BSt Topper</p>
+                <div className="flex flex-col items-center justify-center bg-amber-50/55 px-2 py-3 text-center sm:flex-row sm:gap-2.5 sm:px-3">
+                  <Trophy className="hidden h-5 w-5 shrink-0 text-[#854D0E] sm:block" />
+                  <div>
+                    <p className="font-display text-sm font-extrabold leading-none text-[#854D0E] tabular-nums sm:text-base">
+                      100/100
+                    </p>
+                    <p className="mt-1 text-[11px] font-medium leading-tight text-slate-700">
+                      BSt Topper
+                    </p>
+                  </div>
                 </div>
-                <div className="rounded-xl border border-slate-200 bg-white p-2.5 text-center shadow-xs">
-                  <p className="font-display text-sm font-extrabold text-[#9B1C2E] tabular-nums">10+ Yrs</p>
-                  <p className="mt-0.5 text-[10px] font-medium leading-tight text-slate-600">Experience</p>
-                </div>
-              </div>
-
-              {/* Desktop/Tablet Floating Stat Pills */}
-              <div className="hidden sm:flex absolute -top-4 -left-4 items-center gap-2.5 rounded-2xl border border-slate-200/90 bg-white px-3.5 py-2.5 shadow-lg">
-                <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#EEF2FA] text-[#1E2B58]">
-                  <Award className="h-5 w-5" />
-                </div>
-                <div>
-                  <p className="font-display text-sm font-extrabold leading-none text-[#1E2B58] tabular-nums">
-                    100%
-                  </p>
-                  <p className="mt-1 text-[11px] font-medium leading-none text-slate-500">
-                    Annual Result
-                  </p>
-                </div>
-              </div>
-
-              <div className="hidden sm:flex absolute top-6 -right-4 items-center gap-2.5 rounded-2xl border border-amber-300/80 bg-white px-3.5 py-2.5 shadow-lg">
-                <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FEF9C3] text-[#854D0E]">
-                  <Trophy className="h-5 w-5" />
-                </div>
-                <div>
-                  <p className="font-display text-sm font-extrabold leading-none text-[#1E2B58] tabular-nums">
-                    100/100
-                  </p>
-                  <p className="mt-1 text-[11px] font-medium leading-none text-slate-600">
-                    BSt Topper
-                  </p>
-                </div>
-              </div>
-
-              <div className="hidden sm:flex absolute -bottom-5 left-6 items-center gap-2.5 rounded-2xl border border-slate-200/90 bg-white px-3.5 py-2.5 shadow-lg">
-                <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FDF2F4] text-[#9B1C2E]">
-                  <GraduationCap className="h-5 w-5" />
-                </div>
-                <div>
-                  <p className="font-display text-sm font-extrabold leading-none text-[#1E2B58] tabular-nums">
-                    10+ Yrs
-                  </p>
-                  <p className="mt-1 text-[11px] font-medium leading-none text-slate-500">
-                    Faculty Experience
-                  </p>
+                <div className="flex flex-col items-center justify-center px-2 py-3 text-center sm:flex-row sm:gap-2.5 sm:px-3">
+                  <GraduationCap className="hidden h-5 w-5 shrink-0 text-[#9B1C2E] sm:block" />
+                  <div>
+                    <p className="font-display text-sm font-extrabold leading-none text-[#9B1C2E] tabular-nums sm:text-base">
+                      10+ Yrs
+                    </p>
+                    <p className="mt-1 text-[11px] font-medium leading-tight text-slate-600">
+                      Experience
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>

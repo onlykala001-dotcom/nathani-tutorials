@@ -99,10 +99,10 @@ export function CoursesSection({ onSelectForDemo }: CoursesSectionProps) {
             return (
               <article
                 key={program.id}
-                className={`group flex h-full flex-col rounded-3xl border bg-white p-6 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg ${
+                className={`flex h-full flex-col rounded-2xl border bg-white p-5 sm:p-6 transition hover:shadow-md ${
                   program.featured
-                    ? 'border-[#1E2B58]/25 shadow-sm ring-1 ring-[#1E2B58]/10'
-                    : 'border-slate-200 shadow-xs'
+                    ? 'border-[#1E2B58]/30 shadow-xs'
+                    : 'border-slate-200'
                 }`}
               >
                 <div className="flex items-start justify-between gap-3">

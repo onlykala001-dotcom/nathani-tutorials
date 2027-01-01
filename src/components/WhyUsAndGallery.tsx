@@ -20,59 +20,57 @@ const benefits = [
     icon: Users,
     title: 'Small Batch Attention',
     description:
-      'Limited students per batch to avoid overcrowding and ensure every learner receives personal tracking and guidance.',
+      'Limited students per batch to avoid overcrowding and ensure personal guidance.',
     accent: 'bg-[#EEF2FA] text-[#1E2B58]',
-    featured: true,
   },
   {
     icon: Snowflake,
     title: 'Air-Conditioned Classrooms',
     description:
-      'Comfortable, distraction-free AC classrooms designed for sharp focus across long board and foundation sessions.',
+      'Comfortable, distraction-free AC classrooms built for sharp daily focus.',
     accent: 'bg-sky-50 text-sky-700',
   },
   {
     icon: ClipboardCheck,
     title: 'Weekly & Mock Tests',
     description:
-      'Regular tests, full-length mock exams, sample papers, and previous-year question (PYQ) practice to build exam confidence.',
+      'Regular tests, mock exams, sample papers, and PYQ practice for exam readiness.',
     accent: 'bg-[#FDF2F4] text-[#9B1C2E]',
   },
   {
     icon: HelpCircle,
     title: 'Doubt-Clearing Sessions',
     description:
-      'Dedicated one-on-one and group doubt support with friendly, approachable faculty holding 10+ years of experience.',
+      'Dedicated doubt support with friendly faculty holding 10+ years of experience.',
     accent: 'bg-[#FEF9C3] text-[#854D0E]',
   },
   {
     icon: BookMarked,
     title: 'Study Material & Library',
     description:
-      'Comprehensive printed study notes paired with a well-stocked reference library for deeper concept mastery.',
+      'Printed study notes paired with a well-stocked reference library.',
     accent: 'bg-[#EEF2FA] text-[#1E2B58]',
   },
   {
     icon: Laptop,
-    title: 'Online E-Learning Resources',
+    title: 'Online Resources',
     description:
-      'Supplemental digital resources to revise key topics and keep pace alongside classroom instruction.',
+      'Supplemental e-learning materials for quick revision alongside lectures.',
     accent: 'bg-emerald-50 text-emerald-700',
   },
   {
     icon: Compass,
-    title: 'Career & Stress Counseling',
+    title: 'Career Counseling',
     description:
-      'Thoughtful guidance to help students choose post-12th commerce pathways and stay calm under board exam pressure.',
+      'Guidance for post-12th commerce choices and stress management during exams.',
     accent: 'bg-[#FDF2F4] text-[#9B1C2E]',
   },
   {
     icon: Handshake,
-    title: 'Regular PTMs & Updates',
+    title: 'Regular PTMs',
     description:
-      'Structured Parent-Teacher Meetings and regular performance assessments so families stay informed at every step.',
+      'Ongoing performance assessments and Parent-Teacher Meetings to keep families informed.',
     accent: 'bg-[#EEF2FA] text-[#1E2B58]',
-    featured: true,
   },
 ];
 
@@ -114,22 +112,18 @@ export function WhyUsAndGallery() {
             </p>
           </div>
 
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {benefits.map((b) => {
               const Icon = b.icon;
               return (
                 <article
                   key={b.title}
-                  className={`flex flex-col rounded-2xl border p-5 transition hover:border-[#1E2B58]/30 hover:shadow-md ${
-                    b.featured
-                      ? 'border-[#1E2B58]/20 bg-gradient-to-br from-[#F8FAFC] to-white lg:col-span-2'
-                      : 'border-slate-200 bg-white'
-                  }`}
+                  className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-5 transition hover:border-[#1E2B58]/30 hover:shadow-sm"
                 >
-                  <div className={`flex h-11 w-11 items-center justify-center rounded-xl ${b.accent}`}>
+                  <div className={`flex h-10 w-10 items-center justify-center rounded-xl ${b.accent}`}>
                     <Icon className="h-5 w-5" />
                   </div>
-                  <h3 className="mt-4 font-display text-base font-bold text-[#1E2B58]">
+                  <h3 className="mt-3.5 font-display text-[15px] font-bold text-[#1E2B58]">
                     {b.title}
                   </h3>
                   <p className="mt-1.5 text-sm leading-relaxed text-slate-600">

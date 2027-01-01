@@ -182,7 +182,7 @@ export function InquirySection({ preselectedCourse, onCourseConsumed }: InquiryS
         <div className="mt-10 grid gap-6 lg:grid-cols-12 lg:gap-8">
           {/* Left Column: Live IST Status & Contact Info */}
           <div className="lg:col-span-5 flex flex-col gap-5">
-            <div className="rounded-3xl bg-[#1E2B58] p-6 text-white shadow-lg sm:p-7">
+            <div className="rounded-2xl bg-[#1E2B58] p-6 text-white shadow-sm sm:p-7">
               {/* Live IST Badge */}
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span
@@ -291,7 +291,7 @@ export function InquirySection({ preselectedCourse, onCourseConsumed }: InquiryS
 
           {/* Right Column: Dual-Submission Inquiry Form */}
           <div className="lg:col-span-7">
-            <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs sm:p-8">
               {submitted ? (
                 <div className="animate-fade-slide-up py-2">
                   <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-[#15803D] ring-1 ring-emerald-200">

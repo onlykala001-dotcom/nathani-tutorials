@@ -22,9 +22,10 @@ export function ImageWithFallback({
 
   if (!src || hasError) {
     if (initials) {
+      const styleClass = fallbackClassName || 'bg-[#1E2B58] text-white';
       return (
         <div
-          className={`flex items-center justify-center bg-[#1E2B58] text-white font-display font-bold tracking-tight ${fallbackClassName || className}`}
+          className={`flex items-center justify-center font-display font-bold tracking-tight select-none ${styleClass}`}
           aria-label={alt}
         >
           <span>{initials}</span>
@@ -32,9 +33,13 @@ export function ImageWithFallback({
       );
     }
 
+    const cardStyle =
+      fallbackClassName ||
+      'bg-gradient-to-br from-[#1E2B58] via-[#26366B] to-[#9B1C2E]/85 text-white';
+
     return (
       <div
-        className={`flex flex-col items-center justify-center gap-2 bg-gradient-to-br from-[#1E2B58] via-[#26366B] to-[#9B1C2E]/85 p-6 text-center text-white ${fallbackClassName || className}`}
+        className={`flex flex-col items-center justify-center gap-2 p-6 text-center ${cardStyle}`}
         role="img"
         aria-label={alt}
       >
