@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #1E2B58;
+  --color-navy-dark: #141D3D;
+  --color-navy-soft: #EEF2FA;
+  --color-crimson: #9B1C2E;
+  --color-crimson-dark: #7E1524;
+  --color-crimson-soft: #FDF2F4;
+  --color-gold: #EAB308;
+  --color-gold-soft: #FEF9C3;
+  --color-gold-ink: #854D0E;
+  --color-surface: #F8FAFC;
+
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #0F172A;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Offset anchor jumps for sticky navbar + announcement bar */
+section[id] {
+  scroll-margin-top: 112px;
+}
+
+@media (max-width: 767px) {
+  section[id] {
+    scroll-margin-top: 100px;
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 0.35s ease-out both;
+}
+
+/* Hide scrollbars cleanly for horizontal pill strips on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
