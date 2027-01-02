@@ -150,7 +150,7 @@ function StudentRow({ student }: { student: StudentResult }) {
 }
 
 export function HallOfFameSection() {
-  const [selectedYear, setSelectedYear] = useState<ResultYearKey>('2025-26');
+  const [selectedYear, setSelectedYear] = useState<ResultYearKey>('2024-25');
   const [showPosters, setShowPosters] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
